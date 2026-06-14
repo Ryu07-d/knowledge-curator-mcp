@@ -1,0 +1,19 @@
+{
+  "name": "knowledge-curator-mcp",
+  "version": "2.0.0",
+  "description": "Local, zero-cost MCP server that fact-checks Markdown/Obsidian notes using a local LLM (Ollama) and free sources (Wikipedia, DuckDuckGo)",
+  "type": "module",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
