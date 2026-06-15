@@ -92,6 +92,12 @@ Add to your Claude Desktop config (`claude_desktop_config.json`):
 **Suggested correction**: 日本の首都は東京である。
 ```
 
+## Case study
+
+See [docs/case-study.md](docs/case-study.md) for an end-to-end walkthrough: ingesting
+PDFs into Markdown locally, then fact-checking the claims — including the example above
+where a naive hit-counter would be fooled but the LLM catches the error.
+
 ## How it works
 
 ```
